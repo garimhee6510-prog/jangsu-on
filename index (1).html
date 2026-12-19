@@ -1,0 +1,2695 @@
+<!DOCTYPE html>
+<html lang="ko"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMjY1MzI4NjAwMTk2NDg1NjU5NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzViMGI0MWVjZDU5MDY4NDNfaW5kZXguaHRtbC05ODkifSwiZXhwIjoxNzk3NjkyMzQxLCJpYXQiOjE3OTc2ODg3NDEsImFsZyI6IlJTMjU2In0.FiRa3NGRUyiW7SD-w3sjXkF78sdpAtMDlO7vQeKeClISolT5fkUHN2jLO61batltAzKr5wiO377WVWC5TIiXCdZoGhg2xucgU3tCDtRXpyRjYyHejDGlPfqIymf9U63xifuWBVMbZMx0TcFgholcjPn9SgwFlqiw35QuNnnTicfV2ByDJp2eNZdH5Nt7BQCdzx_harMBaQyrjLtRnVNB74Hc7jrMXUyslG9kMiC_J3rWllNWgj-TjUbzKw2okkMBwcRGQU5Z91gl_DGM0Sl6CJeHu29xtJK54FQOrtDppi7DZX9smdp7vY46BRWImD55fFGSHHx0HwyRytEMhSN_Eg","c_5b0b41ecd5906843_index.html-989")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3.5-flash-lite","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview","gemini-3.8-flash"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>장수군 버스 시간표 및 요금 조회</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    select::-ms-expand {
+      display: none;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.right-3\.5{right:0.875rem}.top-0{top:0px}.top-1\/2{top:50%}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mr-1{margin-right:0.25rem}.mr-1\.5{margin-right:0.375rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-44{height:11rem}.h-8{height:2rem}.max-h-\[90vh\]{max-height:90vh}.max-h-\[92vh\]{max-height:92vh}.min-h-\[220px\]{min-height:220px}.min-h-\[58px\]{min-height:58px}.min-h-screen{min-height:100vh}.min-h-\[64px\]{min-height:64px}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-44{width:11rem}.w-8{width:2rem}.w-full{width:100%}.min-w-\[140px\]{min-width:140px}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-4{--tw-translate-y:1rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-0{--tw-translate-y:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.break-keep{word-break:keep-all}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/70{border-color:rgb(253 230 138 / 0.7)}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.border-emerald-600{--tw-border-opacity:1;border-color:rgb(5 150 105 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-rose-300{--tw-border-opacity:1;border-color:rgb(253 164 175 / var(--tw-border-opacity, 1))}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-amber-50\/80{background-color:rgb(255 251 235 / 0.8)}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-50\/60{background-color:rgb(255 241 242 / 0.6)}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-sky-900{--tw-bg-opacity:1;background-color:rgb(12 74 110 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/60{background-color:rgb(15 23 42 / 0.6)}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-emerald-50\/70{background-color:rgb(236 253 245 / 0.7)}.bg-rose-50\/70{background-color:rgb(255 241 242 / 0.7)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.object-contain{object-fit:contain}.p-10{padding:2.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pb-1{padding-bottom:0.25rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pb-8{padding-bottom:2rem}.pr-10{padding-right:2.5rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.leading-none{line-height:1}.tracking-tight{letter-spacing:-0.025em}.tracking-widest{letter-spacing:0.1em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-sky-200{--tw-text-opacity:1;color:rgb(186 230 253 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-900{--tw-text-opacity:1;color:rgb(12 74 110 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-rose-950{--tw-text-opacity:1;color:rgb(76 5 25 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-xl::file-selector-button{border-radius:0.75rem}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-emerald-50::file-selector-button{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.file\:px-3\.5::file-selector-button{padding-left:0.875rem;padding-right:0.875rem}.file\:py-2::file-selector-button{padding-top:0.5rem;padding-bottom:0.5rem}.file\:text-xs::file-selector-button{font-size:0.75rem;line-height:1rem}.file\:font-bold::file-selector-button{font-weight:700}.file\:text-emerald-700::file-selector-button{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.hover\:border-blue-300:hover{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-100:hover{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-100:hover{--tw-bg-opacity:1;background-color:rgb(224 242 254 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-700:hover{--tw-bg-opacity:1;background-color:rgb(3 105 161 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100\/80:hover{background-color:rgb(241 245 249 / 0.8)}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:text-emerald-900:hover{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-emerald-700:hover{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.hover\:file\:bg-emerald-100::file-selector-button:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.focus\:border-amber-600:focus{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.focus\:border-emerald-500:focus{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.focus\:border-emerald-600:focus{--tw-border-opacity:1;border-color:rgb(5 150 105 / var(--tw-border-opacity, 1))}.focus\:border-sky-600:focus{--tw-border-opacity:1;border-color:rgb(2 132 199 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:grid-cols-\[auto_1fr_auto\]{grid-template-columns:auto 1fr auto}.sm\:flex-row{flex-direction:row}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:p-5{padding:1.25rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- Top Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-xs">
+    <div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 select-none">
+        <button type="button" onclick="handleBrandIconTap()" class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white text-lg shadow-sm shrink-0 focus:outline-none">
+          <i class="fa-solid fa-bus"></i>
+        </button>
+        <div>
+          <h1 class="text-base sm:text-lg font-black text-slate-900 tracking-tight leading-tight">장수군 버스 시간표</h1>
+          <p class="text-[11px] text-slate-500 font-semibold">완행 · 직행 시간표 및 요금 안내</p>
+        </div>
+      </div>
+
+      <!-- Manage & Add Buttons (Visible ONLY when logged in) -->
+      <div id="adminHeaderControls" class="items-center gap-1.5 sm:gap-2 hidden">
+        <button type="button" onclick="openFirebaseSetupModal()" class="bg-sky-50 hover:bg-sky-100 text-sky-700 font-bold text-xs px-2.5 sm:px-3 py-2 rounded-xl transition flex items-center gap-1.5 border border-sky-200" title="구글 Firebase 외부 배포 연동">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <span class="hidden sm:inline">구글 서버연동</span>
+        </button>
+        <button type="button" onclick="openQrModal()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs px-2.5 sm:px-3 py-2 rounded-xl transition flex items-center gap-1.5 border border-slate-200" title="배포용 QR코드 만들기">
+          <i class="fa-solid fa-qrcode text-emerald-700"></i>
+          <span class="hidden sm:inline">QR코드</span>
+        </button>
+        <button type="button" onclick="openEditorModal(null)" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm px-3 sm:px-3.5 py-2 rounded-xl shadow-xs transition flex items-center gap-1.5">
+          <i class="fa-solid fa-plus"></i>
+          <span>노선 추가/관리</span>
+        </button>
+        <button type="button" onclick="logoutAdminMode()" class="bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs px-2.5 py-2 rounded-xl transition flex items-center gap-1" title="일반 화면으로 나가기">
+          <i class="fa-solid fa-right-from-bracket"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Admin Mode Active Strip (Hidden for public users) -->
+    <div id="adminStatusBanner" class="bg-amber-400 text-slate-950 text-[11px] font-black py-1 px-4 text-center hidden">
+      <i class="fa-solid fa-shield-halved mr-1"></i> 관리자 편집 모드 실행 중 — 수정 시 모든 이용자 화면에 실시간 반영됩니다.
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-3xl w-full mx-auto px-4 pt-5 pb-8 flex-1 space-y-5">
+
+    <!-- STEP 1: Category Selection (완행 vs 직행) -->
+    <div class="grid grid-cols-2 gap-3">
+      <button type="button" id="catBtnLocal" onclick="selectCategory('LOCAL')" class="py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-emerald-600 text-white border-emerald-600 shadow-sm">
+        <i class="fa-solid fa-bus-simple"></i>
+        <span>완행버스</span>
+      </button>
+      <button type="button" id="catBtnExpress" onclick="selectCategory('EXPRESS')" class="py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-white text-slate-600 border-slate-200 hover:border-blue-300">
+        <i class="fa-solid fa-van-shuttle"></i>
+        <span>직행버스</span>
+      </button>
+    </div>
+
+    <!-- STEP 2: Departure & Arrival Terminal Selection -->
+    <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-xs border border-slate-200 space-y-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <!-- Departure Terminal -->
+        <div>
+          <label for="originSelect" class="block text-xs font-extrabold text-slate-500 mb-1.5 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+            출발 터미널
+          </label>
+          <div class="relative">
+            <select id="originSelect" onchange="onOriginChange()" class="w-full appearance-none bg-slate-50 hover:bg-slate-100/80 border-2 border-slate-200 text-slate-900 font-black text-base sm:text-lg rounded-xl px-4 py-3 pr-10 focus:outline-none focus:border-emerald-500 focus:bg-white transition cursor-pointer"><option value="장수">장수</option><option value="장계">장계</option></select>
+            <i class="fa-solid fa-chevron-down text-slate-400 text-sm absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          </div>
+        </div>
+
+        <!-- Arrival Terminal -->
+        <div>
+          <label for="destSelect" class="block text-xs font-extrabold text-slate-500 mb-1.5 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-rose-500 inline-block"></span>
+            도착 터미널
+          </label>
+          <div class="relative">
+            <select id="destSelect" onchange="renderCurrentSchedule()" class="w-full appearance-none bg-slate-50 hover:bg-slate-100/80 border-2 border-slate-200 text-slate-900 font-black text-base sm:text-lg rounded-xl px-4 py-3 pr-10 focus:outline-none focus:border-emerald-500 focus:bg-white transition cursor-pointer"><option value="장계">장계</option><option value="천천">천천</option><option value="번암">번암</option><option value="산서">산서</option></select>
+            <i class="fa-solid fa-chevron-down text-slate-400 text-sm absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Route Chips -->
+      <div class="pt-3 border-t border-slate-100 flex items-center gap-2 overflow-x-auto pb-1">
+        <span class="text-[11px] font-bold text-slate-400 shrink-0">빠른 선택:</span>
+        <div id="quickRouteChips" class="flex items-center gap-1.5 shrink-0">
+        <button type="button" onclick="jumpToRoute('장수', '장계')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장수 → 장계
+        </button>
+      
+        <button type="button" onclick="jumpToRoute('장계', '장수')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장계 → 장수
+        </button>
+      
+        <button type="button" onclick="jumpToRoute('장수', '천천')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장수 → 천천
+        </button>
+      
+        <button type="button" onclick="jumpToRoute('장수', '번암')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장수 → 번암
+        </button>
+      
+        <button type="button" onclick="jumpToRoute('장수', '산서')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장수 → 산서
+        </button>
+      
+        <button type="button" onclick="jumpToRoute('장계', '계북')" class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          장계 → 계북
+        </button>
+      </div>
+      </div>
+    </div>
+
+    <!-- RESULT SECTION -->
+    <div id="resultContainer" class="space-y-4">
+      
+      <!-- Route Header & Fares Card -->
+      <div class="bg-white rounded-2xl p-5 shadow-xs border border-slate-200 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-2.5">
+            <span id="resultCategoryBadge" class="bg-emerald-100 text-emerald-800 text-xs font-black px-2.5 py-1 rounded-lg">완행</span>
+            <h2 id="resultRouteTitle" class="text-xl sm:text-2xl font-black text-slate-900 flex items-center gap-2">
+        <span>장수</span>
+        <i class="fa-solid fa-arrow-right text-slate-400 text-base"></i>
+        <span>장계</span>
+      </h2>
+          </div>
+
+          <button type="button" id="editCurrentRouteBtn" onclick="editCurrentRoute()" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition items-center gap-1.5 shadow-xs hidden">
+            <i class="fa-solid fa-pen-to-square text-amber-300"></i>
+            <span>이 노선 바로 수정하기</span>
+          </button>
+        </div>
+
+        <!-- Fares Grid -->
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3">
+          <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="text-[11px] sm:text-xs text-slate-500 font-bold block mb-0.5">일반 (성인)</span>
+            <strong id="fareAdult" class="text-lg sm:text-xl font-black text-slate-900">1,000원</strong>
+          </div>
+          <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="text-[11px] sm:text-xs text-slate-500 font-bold block mb-0.5">청소년 (50%)</span>
+            <strong id="fareYouth" class="text-lg sm:text-xl font-black text-emerald-700">500원</strong>
+          </div>
+          <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3 text-center">
+            <span class="text-[11px] sm:text-xs text-slate-500 font-bold block mb-0.5">어린이 (50%)</span>
+            <strong id="fareChild" class="text-lg sm:text-xl font-black text-sky-700">500원</strong>
+          </div>
+        </div>
+
+        <!-- Route Note -->
+        <div class="bg-amber-50/80 border border-amber-200/70 px-3.5 py-2.5 rounded-xl flex items-start gap-2 text-xs sm:text-sm text-amber-900">
+          <i class="fa-solid fa-circle-info text-amber-600 mt-0.5 shrink-0"></i>
+          <span id="routeNoteText" class="font-semibold leading-snug">장수군 농어촌버스 단일요금 (청소년·어린이 50% 할인)</span>
+        </div>
+      </div>
+
+      <!-- Departure Timetable Card -->
+      <div class="bg-white rounded-2xl p-5 shadow-xs border border-slate-200 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div class="flex items-center gap-2">
+            <i class="fa-regular fa-clock text-emerald-600 text-base"></i>
+            <h3 class="text-base font-black text-slate-900">출발 시간표</h3>
+            <span id="timeCountBadge" class="bg-slate-100 text-slate-600 text-xs px-2 py-0.5 rounded-full font-extrabold">총 12회</span>
+          </div>
+          <div id="firstLastSummary" class="text-xs font-bold text-slate-500">첫차 06:50 · 막차 19:00</div>
+        </div>
+
+        <!-- Times Grid -->
+        <div id="timesGrid" class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2.5 pt-1">
+            <div class="bg-emerald-50/70 border-emerald-300 text-emerald-950 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              <span class="block text-[10px] font-black text-emerald-600 leading-none mb-0.5">첫차</span>
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">06:50</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">07:40</span>
+              <span class="mt-1 inline-block text-[11px] font-bold text-slate-600 bg-white/90 border border-slate-200/90 px-1.5 py-0.5 rounded-md leading-tight break-keep">계남 경유</span>
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">08:30</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">09:30</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">10:40</span>
+              <span class="mt-1 inline-block text-[11px] font-bold text-slate-600 bg-white/90 border border-slate-200/90 px-1.5 py-0.5 rounded-md leading-tight break-keep">계남 경유</span>
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">11:50</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">13:10</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">14:20</span>
+              <span class="mt-1 inline-block text-[11px] font-bold text-slate-600 bg-white/90 border border-slate-200/90 px-1.5 py-0.5 rounded-md leading-tight break-keep">계남 경유</span>
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">15:30</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">16:40</span>
+              
+            </div>
+          
+            <div class="bg-slate-50 border-slate-200 text-slate-900 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">17:50</span>
+              
+            </div>
+          
+            <div class="bg-rose-50/70 border-rose-300 text-rose-950 border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              <span class="block text-[10px] font-black text-rose-600 leading-none mb-0.5">막차</span>
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">19:00</span>
+              
+            </div>
+          </div>
+      </div>
+
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyResultState" class="hidden bg-white rounded-2xl p-10 text-center border border-slate-200 space-y-3">
+      <div class="w-12 h-12 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto text-xl">
+        <i class="fa-solid fa-bus-simple"></i>
+      </div>
+      <div>
+        <p class="font-black text-slate-800">해당 구간의 등록된 시간표가 없습니다.</p>
+        <p id="emptyStateSubText" class="text-xs text-slate-500 mt-1">상단의 [노선 추가/관리] 버튼을 눌러 시간표와 요금을 직접 등록해보세요.</p>
+      </div>
+      <button type="button" id="emptyStateAddBtn" onclick="openEditorModal(null)" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition inline-flex items-center gap-1.5 hidden">
+        <i class="fa-solid fa-plus"></i> 이 노선 새로 추가하기
+      </button>
+    </div>
+
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="max-w-3xl w-full mx-auto px-4 py-6 mt-2 border-t border-slate-200/80 text-center text-xs text-slate-400 space-y-1">
+    <p class="font-semibold text-slate-500">장수군 농어촌버스 · 시외직행버스 운행정보 안내</p>
+    <p class="text-[11px]">운행 시간 및 요금은 운수사 사정에 따라 일부 변경될 수 있습니다.</p>
+    <div id="footerAdminLogoutWrap" class="pt-2 hidden">
+      <button type="button" onclick="logoutAdminMode()" class="text-[11px] text-amber-800 bg-amber-100 hover:bg-amber-200 font-bold px-3 py-1 rounded-lg transition">
+        관리자 모드 종료 (일반 화면으로 보기)
+      </button>
+    </div>
+  </footer>
+
+  <!-- ==================== ADMIN LOGIN MODAL (?admin=1) ==================== -->
+  <div id="adminLoginModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl w-full max-w-sm shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-lock text-amber-400"></i>
+          <h3 class="font-black text-base">관리자 인증</h3>
+        </div>
+        <button type="button" onclick="closeAdminLoginModal()" class="text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <form onsubmit="submitAdminLogin(event)" class="p-6 space-y-4">
+        <p class="text-xs text-slate-600 font-medium leading-relaxed">
+          시간표와 요금을 추가·수정하려면 관리자 비밀번호를 입력하세요.<br>
+          <span class="text-slate-400">(초기 비밀번호: <strong class="text-slate-700">1234</strong>)</span>
+        </p>
+        <div>
+          <input type="password" id="adminPasswordInput" placeholder="비밀번호 입력" required="" class="w-full bg-slate-50 border-2 border-slate-200 rounded-xl px-4 py-3 font-black text-center text-lg tracking-widest focus:outline-none focus:border-emerald-500">
+        </div>
+        <div class="flex gap-2">
+          <button type="button" onclick="closeAdminLoginModal()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl text-sm transition">
+            취소
+          </button>
+          <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-black py-3 rounded-xl text-sm transition shadow-sm">
+            로그인
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== QR CODE GENERATOR MODAL ==================== -->
+  <div id="qrModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl w-full max-w-md shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-qrcode text-emerald-400"></i>
+          <h3 class="font-black text-base">배포용 QR코드 만들기</h3>
+        </div>
+        <button type="button" onclick="closeQrModal()" class="text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 text-center">
+        <p class="text-xs text-slate-600 font-medium leading-relaxed text-left bg-slate-50 p-3 rounded-xl border border-slate-200">
+          주민들이 스캔할 <strong>정식 배포 사이트 주소(https://...)</strong>를 입력하세요.<br>
+          <span class="text-rose-600 font-bold">※ 임시 미리보기 주소는 스마트폰에서 열리지 않습니다.</span>
+        </p>
+        <div class="flex gap-1.5">
+          <input type="url" id="qrUrlInput" placeholder="https://내사이트주소.web.app" class="flex-1 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slate-800 focus:outline-none focus:border-emerald-500">
+          <button type="button" onclick="clearQrUrlInput()" class="bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-xs px-2.5 py-2 rounded-xl shrink-0 transition">
+            지우기
+          </button>
+          <button type="button" onclick="generateQrPreview()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl shrink-0 transition">
+            생성
+          </button>
+        </div>
+        <div id="qrPreviewBox" class="bg-white border-2 border-slate-200 rounded-2xl p-5 flex flex-col items-center justify-center min-h-[220px]">
+          <img id="qrImage" src="" alt="QR코드" class="w-44 h-44 object-contain hidden">
+          <p id="qrPlaceholderText" class="text-xs text-slate-400 font-semibold">배포된 사이트 주소를 입력하고 [생성]을 누르세요.</p>
+          <p id="qrCaptionText" class="text-[11px] font-black text-slate-700 mt-2 hidden">장수군 버스 시간표 · 요금 조회</p>
+        </div>
+        <div class="flex gap-2">
+          <button type="button" onclick="downloadQrImage()" class="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-bold py-2.5 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-download"></i> QR 이미지 저장
+          </button>
+          <button type="button" onclick="closeQrModal()" class="px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-2.5 rounded-xl text-xs transition">
+            닫기
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GOOGLE FIREBASE SETUP MODAL ==================== -->
+  <div id="firebaseSetupModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-xs z-50 items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl w-full max-w-lg shadow-2xl border border-slate-200 overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-6 py-4 bg-sky-900 text-white flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-cloud-arrow-up text-sky-300"></i>
+          <h3 class="font-black text-base">구글 무료 서버(Firebase) 연동 배포</h3>
+        </div>
+        <button type="button" onclick="closeFirebaseSetupModal()" class="text-sky-200 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 overflow-y-auto text-xs text-slate-700">
+        <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 space-y-1.5 leading-relaxed">
+          <p class="font-black text-sky-900 text-sm">📌 평생 무료 공식 홈페이지 만드는 방법</p>
+          <ol class="list-decimal list-inside space-y-1 text-slate-700 font-medium">
+            <li>구글 <strong>Firebase 콘솔</strong>(console.firebase.google.com)에서 무료 프로젝트 생성</li>
+            <li><strong>Firestore Database</strong> 만들기 (테스트 모드)</li>
+            <li>프로젝트 설정(⚙️) → 웹 앱 추가 후 <strong>firebaseConfig</strong> 코드 복사</li>
+            <li>아래 칸에 붙여넣고 <strong>[배포용 index.html 저장]</strong> 클릭 후 Firebase Hosting에 업로드</li>
+          </ol>
+        </div>
+        <div>
+          <label class="block font-extrabold text-slate-800 mb-1.5">Firebase 설정 코드 (firebaseConfig) 붙여넣기</label>
+          <textarea id="firebaseConfigInput" rows="6" placeholder="const firebaseConfig = {
+  apiKey: &quot;AIzaSy...&quot;,
+  authDomain: &quot;jangsu-bus.firebaseapp.com&quot;,
+  projectId: &quot;jangsu-bus&quot;,
+  ...
+};" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 font-mono text-[11px] focus:outline-none focus:border-sky-600"></textarea>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-2">
+          <button type="button" onclick="exportConfiguredHtml()" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-black py-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+            <i class="fa-solid fa-file-arrow-down"></i> 구글 서버 연결된 배포용 index.html 저장
+          </button>
+          <button type="button" onclick="closeFirebaseSetupModal()" class="px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl text-xs transition">
+            닫기
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ROUTE EDITOR MODAL ==================== -->
+  <div id="editorModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white rounded-3xl w-full max-w-2xl shadow-2xl border border-slate-200 overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      
+      <!-- Modal Header -->
+      <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-pen-ruler text-emerald-400"></i>
+          <h3 class="font-black text-base sm:text-lg">시간표 · 요금 직접 입력 및 수정</h3>
+        </div>
+        <button type="button" onclick="closeEditorModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Modal Mode Tabs -->
+      <div class="flex border-b border-slate-200 bg-slate-50 px-5 pt-2 gap-2 shrink-0">
+        <button type="button" id="modalTabForm" onclick="switchModalTab('FORM')" class="px-4 py-2.5 text-xs sm:text-sm font-black border-b-2 border-emerald-600 text-emerald-700">
+          노선 입력 · 수정
+        </button>
+        <button type="button" id="modalTabList" onclick="switchModalTab('LIST')" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+          전체 노선 목록 (<span id="totalRoutesCount">0</span>)
+        </button>
+        <button type="button" id="modalTabBackup" onclick="switchModalTab('BACKUP')" class="px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+          백업 · 보안
+        </button>
+      </div>
+
+      <!-- Modal Body (Scrollable) -->
+      <div class="p-5 overflow-y-auto flex-1">
+
+        <!-- TAB 1: ADD / EDIT FORM -->
+        <form id="routeEditorForm" onsubmit="handleSaveRoute(event)" class="space-y-4">
+          <input type="hidden" id="editRouteId" value="">
+
+          <div id="editingStatusBanner" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-900 px-3.5 py-2.5 rounded-xl text-xs font-bold flex items-center justify-between">
+            <span><i class="fa-solid fa-pen mr-1.5 text-emerald-600"></i> 기존 노선 수정 중</span>
+            <button type="button" onclick="resetFormToNew()" class="underline text-emerald-700 hover:text-emerald-900">새 노선 등록으로 전환</button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-extrabold text-slate-600 mb-1">버스 구분 *</label>
+              <select id="formCat" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:border-emerald-500">
+                <option value="LOCAL">완행버스 (군내)</option>
+                <option value="EXPRESS">직행버스 (시외)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-extrabold text-slate-600 mb-1">출발 터미널 *</label>
+              <input type="text" id="formOrigin" list="terminalSuggestions" placeholder="예: 장수" required="" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:border-emerald-500">
+            </div>
+            <div>
+              <label class="block text-xs font-extrabold text-slate-600 mb-1">도착 터미널 *</label>
+              <input type="text" id="formDest" list="terminalSuggestions" placeholder="예: 천천" required="" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-sm font-bold focus:outline-none focus:border-emerald-500">
+            </div>
+          </div>
+
+          <datalist id="terminalSuggestions">
+            <option value="장수"></option>
+            <option value="장계"></option>
+            <option value="번암"></option>
+            <option value="산서"></option>
+            <option value="천천"></option>
+            <option value="계북"></option>
+            <option value="계남"></option>
+            <option value="전주"></option>
+            <option value="남원"></option>
+            <option value="진안"></option>
+            <option value="대전"></option>
+            <option value="서울(남부)"></option>
+          </datalist>
+
+          <!-- Fares Input -->
+          <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-extrabold text-slate-700">요금 입력 (원)</span>
+              <button type="button" onclick="autoFillDiscountFares()" class="text-[11px] bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold px-2.5 py-1 rounded-lg transition">
+                청소년·어린이(50%) 자동계산
+              </button>
+            </div>
+            <div class="grid grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[11px] font-bold text-slate-500 mb-1">일반 (성인)</label>
+                <input type="number" id="formAdult" min="0" step="50" value="1000" required="" oninput="onAdultFareInput()" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-black text-right focus:outline-none focus:border-emerald-500">
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-slate-500 mb-1">청소년 (50%)</label>
+                <input type="number" id="formYouth" min="0" step="50" value="500" required="" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-black text-right text-emerald-700 focus:outline-none focus:border-emerald-500">
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-slate-500 mb-1">어린이 (50%)</label>
+                <input type="number" id="formChild" min="0" step="50" value="500" required="" class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-black text-right text-sky-700 focus:outline-none focus:border-emerald-500">
+              </div>
+            </div>
+          </div>
+
+          <!-- Departure Times Manager -->
+          <div class="bg-slate-50 p-3.5 rounded-2xl border border-slate-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-extrabold text-slate-700">출발 시간표 및 시간별 경유지 입력 *</label>
+              <span id="chipCountLabel" class="text-[11px] font-bold text-emerald-700">0회 등록됨</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-[auto_1fr_auto] gap-2">
+              <input type="time" id="singleTimePicker" value="08:00" class="bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-black focus:outline-none focus:border-emerald-500">
+              <input type="text" id="singleViaInput" placeholder="경유지 (선택사항: 예: 나봄, 진안)" class="bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-bold focus:outline-none focus:border-emerald-500">
+              <button type="button" onclick="addSingleTimeChip()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl transition shrink-0">
+                + 시간 추가
+              </button>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl p-2.5 min-h-[58px]">
+              <p class="text-[11px] text-slate-400 font-semibold mb-2">
+                <i class="fa-solid fa-hand-pointer mr-1"></i> 아래 시간 칩을 클릭하면 해당 시간의 경유지를 바로 수정할 수 있습니다.
+              </p>
+              <div id="formTimeChipsContainer" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <div id="chipViaEditBox" class="hidden bg-emerald-50 border border-emerald-200 rounded-xl p-2.5 flex flex-wrap items-center gap-2">
+              <span id="editingChipTimeLabel" class="font-mono text-xs font-black text-emerald-900 bg-white px-2 py-1 rounded-lg border border-emerald-200">08:00</span>
+              <input type="text" id="editingChipViaInput" placeholder="예: 나봄 경유, 진안 경유 (비우면 삭제)" class="flex-1 min-w-[140px] bg-white border border-emerald-300 rounded-lg px-2.5 py-1 text-xs font-bold focus:outline-none focus:border-emerald-600">
+              <button type="button" onclick="saveChipViaEdit()" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3 py-1 rounded-lg transition">
+                적용
+              </button>
+              <button type="button" onclick="closeChipViaEdit()" class="text-slate-500 hover:text-slate-800 text-xs font-bold px-2 py-1">
+                닫기
+              </button>
+            </div>
+
+            <details class="text-xs">
+              <summary class="cursor-pointer font-bold text-slate-500 hover:text-slate-800 select-none">
+                여러 시간 한꺼번에 붙여넣기 (경유지는 괄호 안에 표기)
+              </summary>
+              <div class="mt-2 space-y-2">
+                <textarea id="bulkTimesTextarea" rows="2" placeholder="예: 07:10(나봄), 09:30(진안), 13:00, 17:40(나봄)" class="w-full bg-white border border-slate-300 rounded-xl p-2.5 text-xs font-mono focus:outline-none focus:border-emerald-500"></textarea>
+                <button type="button" onclick="applyBulkTimes()" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs px-3 py-1.5 rounded-lg transition">
+                  입력한 시간 일괄 적용
+                </button>
+              </div>
+            </details>
+          </div>
+
+          <!-- Note -->
+          <div>
+            <label class="block text-xs font-extrabold text-slate-600 mb-1">노선 공통 안내 / 메모</label>
+            <input type="text" id="formNote" placeholder="예: 천천 경유 · 장수~천천 구간 일반 1,000원 단일요금" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-sm font-medium focus:outline-none focus:border-emerald-500">
+          </div>
+
+          <!-- Submit Buttons -->
+          <div class="pt-2 flex items-center gap-2.5">
+            <button type="submit" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-black py-3.5 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm sm:text-base">
+              <i class="fa-solid fa-check"></i>
+              <span>저장하고 시간표 바로 보기</span>
+            </button>
+            <button type="button" id="deleteEditingRouteBtn" onclick="deleteCurrentEditingRoute()" class="hidden bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200 font-bold px-4 py-3.5 rounded-2xl text-sm transition">
+              삭제
+            </button>
+          </div>
+        </form>
+
+        <!-- TAB 2: ALL ROUTES LIST -->
+        <div id="modalListView" class="hidden space-y-3">
+          <div class="flex items-center justify-between">
+            <p class="text-xs text-slate-500 font-semibold">수정할 노선을 선택하세요.</p>
+            <button type="button" onclick="resetFormToNew()" class="bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+              + 새 노선 추가
+            </button>
+          </div>
+          <div id="allRoutesManageList" class="space-y-2"></div>
+        </div>
+
+        <!-- TAB 3: BACKUP / SECURITY -->
+        <div id="modalBackupView" class="hidden space-y-4">
+          <div class="bg-amber-50/70 p-4 rounded-2xl border border-amber-200 space-y-2.5">
+            <h4 class="font-black text-sm text-amber-950"><i class="fa-solid fa-key mr-1.5 text-amber-600"></i>관리자 비밀번호 변경</h4>
+            <div class="flex gap-2">
+              <input type="text" id="newAdminPasswordInput" placeholder="새 비밀번호 입력 (예: 5678)" class="flex-1 bg-white border border-amber-300 rounded-xl px-3 py-2 text-xs font-bold focus:outline-none focus:border-amber-600">
+              <button type="button" onclick="changeAdminPassword()" class="bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs px-4 py-2 rounded-xl transition shrink-0">
+                비밀번호 저장
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2">
+            <h4 class="font-black text-sm text-slate-800">데이터 백업 (파일 내보내기)</h4>
+            <p class="text-xs text-slate-500">직접 입력한 모든 노선 시간표와 요금을 JSON 파일로 저장합니다.</p>
+            <button type="button" onclick="exportRoutesJson()" class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition inline-flex items-center gap-1.5">
+              <i class="fa-solid fa-download"></i> 백업 파일 저장 (.json)
+            </button>
+          </div>
+
+          <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-2">
+            <h4 class="font-black text-sm text-slate-800">백업 파일 불러오기</h4>
+            <p class="text-xs text-slate-500">저장해둔 JSON 파일을 선택하여 복원합니다.</p>
+            <input type="file" id="importJsonInput" accept=".json" onchange="importRoutesJson(event)" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-bold file:bg-emerald-50 file:text-emerald-700 hover:file:bg-emerald-100 cursor-pointer">
+          </div>
+
+          <div class="bg-rose-50/60 p-4 rounded-2xl border border-rose-200 space-y-2">
+            <h4 class="font-black text-sm text-rose-800">초기 기본 시간표로 되돌리기</h4>
+            <p class="text-xs text-rose-600">수정 내역을 지우고 처음 제공된 장수군 기본 시간표로 초기화합니다.</p>
+            <button type="button" id="resetDefaultBtn" onclick="confirmResetToDefault()" class="bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition">
+              초기 데이터로 복원
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-2xl shadow-xl z-50 transition-all duration-300 pointer-events-none flex items-center gap-2 opacity-0 translate-y-4">
+    <i id="toastIcon" class="fa-solid fa-circle-exclamation text-rose-400"></i>
+    <span id="toastMessage">firebaseConfig 중괄호({ ... }) 내용을 정확히 붙여넣어 주세요.</span>
+  </div>
+
+  <script id="customFirebaseConfigScript">
+    window.__USER_FIREBASE_CONFIG__ = {
+  "apiKey": "AIzaSyB_gmF_HmjHCvQtbvQrRX5WyIMr1YMXomI",
+  "authDomain": "jangsu-on.firebaseapp.com",
+  "databaseURL": "https://jangsu-on-default-rtdb.asia-southeast1.firebasedatabase.app",
+  "projectId": "jangsu-on",
+  "storageBucket": "jangsu-on.firebasestorage.app",
+  "messagingSenderId": "298072911875",
+  "appId": "1:298072911875:web:3899ab46b86f10e858de36",
+  "measurementId": "G-WM9P2DYQMJ"
+};
+  </script>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const DEFAULT_ROUTES = [
+      {
+        id: 'loc_jangsu_janggye',
+        cat: 'LOCAL',
+        origin: '장수',
+        dest: '장계',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '06:50', via: '' },
+          { time: '07:40', via: '계남 경유' },
+          { time: '08:30', via: '' },
+          { time: '09:30', via: '' },
+          { time: '10:40', via: '계남 경유' },
+          { time: '11:50', via: '' },
+          { time: '13:10', via: '' },
+          { time: '14:20', via: '계남 경유' },
+          { time: '15:30', via: '' },
+          { time: '16:40', via: '' },
+          { time: '17:50', via: '' },
+          { time: '19:00', via: '' }
+        ],
+        note: '장수군 농어촌버스 단일요금 (청소년·어린이 50% 할인)'
+      },
+      {
+        id: 'loc_janggye_jangsu',
+        cat: 'LOCAL',
+        origin: '장계',
+        dest: '장수',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '07:10', via: '' },
+          { time: '08:00', via: '' },
+          { time: '09:00', via: '계남 경유' },
+          { time: '10:10', via: '' },
+          { time: '11:20', via: '' },
+          { time: '12:30', via: '' },
+          { time: '13:50', via: '계남 경유' },
+          { time: '15:00', via: '' },
+          { time: '16:10', via: '' },
+          { time: '17:20', via: '' },
+          { time: '18:30', via: '' },
+          { time: '19:40', via: '' }
+        ],
+        note: '장수군 농어촌버스 단일요금 (청소년·어린이 50% 할인)'
+      },
+      {
+        id: 'loc_jangsu_cheoncheon',
+        cat: 'LOCAL',
+        origin: '장수',
+        dest: '천천',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '07:15', via: '나봄 경유' },
+          { time: '09:10', via: '진안 경유' },
+          { time: '11:30', via: '' },
+          { time: '14:00', via: '나봄 경유' },
+          { time: '16:20', via: '진안 경유' },
+          { time: '18:10', via: '' }
+        ],
+        note: '시간대별로 나봄 또는 진안 방면을 경유하니 시간표 하단 표기를 확인하세요.'
+      },
+      {
+        id: 'loc_jangsu_beonam',
+        cat: 'LOCAL',
+        origin: '장수',
+        dest: '번암',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '07:20', via: '' },
+          { time: '09:10', via: '동화 경유' },
+          { time: '11:30', via: '' },
+          { time: '14:00', via: '' },
+          { time: '16:20', via: '동화 경유' },
+          { time: '18:10', via: '' }
+        ],
+        note: '장수 출발 → 번암 방면 (장수군 단일요금)'
+      },
+      {
+        id: 'loc_jangsu_sanseo',
+        cat: 'LOCAL',
+        origin: '장수',
+        dest: '산서',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '07:00', via: '' },
+          { time: '08:50', via: '오산 경유' },
+          { time: '11:10', via: '' },
+          { time: '13:40', via: '' },
+          { time: '16:00', via: '오산 경유' },
+          { time: '18:20', via: '' }
+        ],
+        note: '장수 출발 → 산서 방면 (장수군 단일요금)'
+      },
+      {
+        id: 'loc_janggye_gyebuk',
+        cat: 'LOCAL',
+        origin: '장계',
+        dest: '계북',
+        adult: 1000,
+        youth: 500,
+        child: 500,
+        times: [
+          { time: '07:30', via: '' },
+          { time: '09:40', via: '토옥동 경유' },
+          { time: '12:10', via: '' },
+          { time: '14:50', via: '' },
+          { time: '17:30', via: '' }
+        ],
+        note: '장계 출발 → 계북 방면 (장수군 단일요금)'
+      },
+      {
+        id: 'exp_jangsu_jeonju',
+        cat: 'EXPRESS',
+        origin: '장수',
+        dest: '전주',
+        adult: 7800,
+        youth: 3900,
+        child: 3900,
+        times: [
+          { time: '07:00', via: '천천·진안 경유' },
+          { time: '08:20', via: '천천·진안 경유' },
+          { time: '09:50', via: '진안 경유' },
+          { time: '11:30', via: '천천·진안 경유' },
+          { time: '13:20', via: '천천·진안 경유' },
+          { time: '15:10', via: '진안 경유' },
+          { time: '17:00', via: '천천·진안 경유' },
+          { time: '18:50', via: '진안 경유' }
+        ],
+        note: '전주시외버스터미널 도착 · 약 1시간 15분 소요'
+      },
+      {
+        id: 'exp_janggye_jeonju',
+        cat: 'EXPRESS',
+        origin: '장계',
+        dest: '전주',
+        adult: 6900,
+        youth: 3450,
+        child: 3450,
+        times: [
+          { time: '07:20', via: '진안 경유' },
+          { time: '08:40', via: '진안 경유' },
+          { time: '10:10', via: '진안 경유' },
+          { time: '11:50', via: '진안 경유' },
+          { time: '13:40', via: '진안 경유' },
+          { time: '15:30', via: '진안 경유' },
+          { time: '17:20', via: '진안 경유' },
+          { time: '19:10', via: '진안 경유' }
+        ],
+        note: '진안 경유 · 전주시외버스터미널 도착'
+      },
+      {
+        id: 'exp_jangsu_namwon',
+        cat: 'EXPRESS',
+        origin: '장수',
+        dest: '남원',
+        adult: 5600,
+        youth: 2800,
+        child: 2800,
+        times: [
+          { time: '07:50', via: '번암 경유' },
+          { time: '10:20', via: '번암 경유' },
+          { time: '13:10', via: '번암 경유' },
+          { time: '15:50', via: '번암 경유' },
+          { time: '18:20', via: '번암 경유' }
+        ],
+        note: '번암 경유 · 남원공용버스터미널 도착'
+      },
+      {
+        id: 'exp_janggye_daejeon',
+        cat: 'EXPRESS',
+        origin: '장계',
+        dest: '대전',
+        adult: 10900,
+        youth: 5450,
+        child: 5450,
+        times: [
+          { time: '08:10', via: '안성·무주 경유' },
+          { time: '11:20', via: '안성·무주 경유' },
+          { time: '14:40', via: '안성·무주 경유' },
+          { time: '17:40', via: '안성·무주 경유' }
+        ],
+        note: '안성·무주 경유 · 대전복합터미널 도착'
+      },
+      {
+        id: 'exp_jangsu_seoul',
+        cat: 'EXPRESS',
+        origin: '장수',
+        dest: '서울(남부)',
+        adult: 23400,
+        youth: 11700,
+        child: 11700,
+        times: [
+          { time: '08:30', via: '장계·무주 경유' },
+          { time: '10:40', via: '장계·무주 경유' },
+          { time: '14:10', via: '장계·무주 경유' },
+          { time: '16:30', via: '장계·무주 경유' }
+        ],
+        note: '장계·무주 경유 · 서울남부터미널 도착 (약 3시간 10분 소요)'
+      }
+    ];
+
+    const STORAGE_KEY = 'jangsu_bus_simple_v2';
+    const ADMIN_PW_STORAGE_KEY = 'jangsu_bus_admin_pw_v1';
+    const DEFAULT_ADMIN_PW = '1234';
+
+    function normalizeTimeEntries(timesArr) {
+      if (!Array.isArray(timesArr)) return [];
+      const mapped = timesArr
+        .map(item => {
+          if (typeof item === 'string') return { time: item.trim(), via: '' };
+          if (item && typeof item === 'object' && item.time) return { time: String(item.time).trim(), via: String(item.via || '').trim() };
+          return null;
+        })
+        .filter(item => item && /^\d{1,2}:\d{2}$/.test(item.time))
+        .map(item => {
+          const [h, m] = item.time.split(':');
+          return { time: `${h.padStart(2, '0')}:${m.padStart(2, '0')}`, via: item.via };
+        });
+      mapped.sort((a, b) => a.time.localeCompare(b.time));
+      return mapped;
+    }
+
+    function normalizeRoutesList(list) {
+      if (!Array.isArray(list)) return JSON.parse(JSON.stringify(DEFAULT_ROUTES));
+      return list.map(r => ({ ...r, times: normalizeTimeEntries(r.times) }));
+    }
+
+    const appState = {
+      routes: [],
+      selectedCategory: 'LOCAL',
+      formTimes: [],
+      editingChipIndex: null,
+      resetConfirmPending: false,
+      isAdmin: false,
+      adminPassword: DEFAULT_ADMIN_PW,
+      cloudEnabled: false,
+      db: null,
+      publicDocRef: null
+    };
+
+    function loadInitialLocalCache() {
+      try {
+        const savedPw = localStorage.getItem(ADMIN_PW_STORAGE_KEY);
+        if (savedPw) appState.adminPassword = savedPw;
+
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            appState.routes = normalizeRoutesList(parsed);
+            return;
+          }
+        }
+      } catch (e) {}
+      appState.routes = normalizeRoutesList(DEFAULT_ROUTES);
+    }
+
+    async function initCloudSync() {
+      try {
+        let firebaseConfig = window.__USER_FIREBASE_CONFIG__;
+        let appId = 'jangsu-bus-public';
+
+        if (!firebaseConfig && typeof __firebase_config !== 'undefined' && __firebase_config) {
+          firebaseConfig = JSON.parse(__firebase_config);
+          if (typeof __app_id !== 'undefined' && __app_id) appId = __app_id;
+        }
+
+        if (!firebaseConfig || !firebaseConfig.apiKey) return;
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        const publicDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'jangsu_bus_config', 'main');
+        appState.db = db;
+        appState.publicDocRef = publicDocRef;
+        appState.cloudEnabled = true;
+
+        onSnapshot(publicDocRef, async (snapshot) => {
+          if (snapshot.exists()) {
+            const data = snapshot.data();
+            if (data.adminPassword) {
+              appState.adminPassword = data.adminPassword;
+              localStorage.setItem(ADMIN_PW_STORAGE_KEY, data.adminPassword);
+            }
+            if (Array.isArray(data.routes) && data.routes.length > 0) {
+              appState.routes = normalizeRoutesList(data.routes);
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.routes));
+
+              const currentOrigin = document.getElementById('originSelect')?.value || null;
+              const currentDest = document.getElementById('destSelect')?.value || null;
+              selectCategory(appState.selectedCategory, currentOrigin, currentDest);
+              if (!document.getElementById('editorModal').classList.contains('hidden')) {
+                renderAllRoutesManageList();
+              }
+            }
+          } else {
+            await persistAllDataToStorage(true);
+          }
+        });
+      } catch (err) {
+        console.warn('Cloud sync fallback to localStorage:', err);
+      }
+    }
+
+    async function persistAllDataToStorage(silent = false) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.routes));
+        localStorage.setItem(ADMIN_PW_STORAGE_KEY, appState.adminPassword);
+      } catch (e) {}
+
+      if (appState.cloudEnabled && appState.publicDocRef) {
+        try {
+          await setDoc(appState.publicDocRef, {
+            routes: appState.routes,
+            adminPassword: appState.adminPassword,
+            updatedAt: Date.now()
+          });
+        } catch (err) {
+          if (!silent) showToast('클라우드 저장 중 오류가 발생했습니다.', true);
+        }
+      }
+    }
+
+    function setAdminMode(active) {
+      appState.isAdmin = active;
+      const headerControls = document.getElementById('adminHeaderControls');
+      const statusBanner = document.getElementById('adminStatusBanner');
+      const editCurrentBtn = document.getElementById('editCurrentRouteBtn');
+      const emptyAddBtn = document.getElementById('emptyStateAddBtn');
+      const emptySubText = document.getElementById('emptyStateSubText');
+      const footerLogoutWrap = document.getElementById('footerAdminLogoutWrap');
+
+      if (active) {
+        sessionStorage.setItem('jangsu_bus_admin_auth_v1', 'true');
+        headerControls.classList.remove('hidden');
+        headerControls.classList.add('flex');
+        statusBanner.classList.remove('hidden');
+        editCurrentBtn.classList.remove('hidden');
+        editCurrentBtn.classList.add('flex');
+        emptyAddBtn.classList.remove('hidden');
+        emptySubText.textContent = '상단의 [노선 추가/관리] 버튼을 눌러 시간표와 요금을 직접 등록해보세요.';
+        footerLogoutWrap.classList.remove('hidden');
+      } else {
+        sessionStorage.removeItem('jangsu_bus_admin_auth_v1');
+        headerControls.classList.add('hidden');
+        headerControls.classList.remove('flex');
+        statusBanner.classList.add('hidden');
+        editCurrentBtn.classList.add('hidden');
+        editCurrentBtn.classList.remove('flex');
+        emptyAddBtn.classList.add('hidden');
+        emptySubText.textContent = '다른 출발지 또는 도착지를 선택해 주세요.';
+        footerLogoutWrap.classList.add('hidden');
+      }
+    }
+
+    function openAdminLoginModal() {
+      const modal = document.getElementById('adminLoginModal');
+      const input = document.getElementById('adminPasswordInput');
+      input.value = '';
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeAdminLoginModal() {
+      const modal = document.getElementById('adminLoginModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitAdminLogin(e) {
+      e.preventDefault();
+      const inputPw = document.getElementById('adminPasswordInput').value.trim();
+      if (inputPw === appState.adminPassword) {
+        closeAdminLoginModal();
+        setAdminMode(true);
+        showToast('관리자 모드로 로그인되었습니다.');
+      } else {
+        showToast('비밀번호가 일치하지 않습니다.', true);
+        document.getElementById('adminPasswordInput').select();
+      }
+    }
+
+    function logoutAdminMode() {
+      setAdminMode(false);
+      closeEditorModal();
+      closeQrModal();
+      closeFirebaseSetupModal();
+      const url = new URL(window.location.href);
+      if (url.searchParams.has('admin')) {
+        url.searchParams.delete('admin');
+        window.history.replaceState({}, '', url.toString());
+      }
+      showToast('일반 사용자 화면으로 전환되었습니다.');
+    }
+
+    async function changeAdminPassword() {
+      const newPw = document.getElementById('newAdminPasswordInput').value.trim();
+      if (newPw.length < 4) {
+        showToast('비밀번호는 최소 4자리 이상으로 입력하세요.', true);
+        return;
+      }
+      appState.adminPassword = newPw;
+      document.getElementById('newAdminPasswordInput').value = '';
+      await persistAllDataToStorage();
+      showToast('관리자 비밀번호가 변경되었습니다.');
+    }
+
+    function openQrModal() {
+      const modal = document.getElementById('qrModal');
+      const urlInput = document.getElementById('qrUrlInput');
+      const img = document.getElementById('qrImage');
+      const placeholder = document.getElementById('qrPlaceholderText');
+      const caption = document.getElementById('qrCaptionText');
+
+      urlInput.value = '';
+      img.classList.add('hidden');
+      caption.classList.add('hidden');
+      placeholder.classList.remove('hidden');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => urlInput.focus(), 50);
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function clearQrUrlInput() {
+      const input = document.getElementById('qrUrlInput');
+      input.value = '';
+      input.focus();
+    }
+
+    function isSandboxOrInvalidUrl(rawUrl) {
+      const lower = rawUrl.toLowerCase();
+      if (!lower.startsWith('http://') && !lower.startsWith('https://')) return true;
+      if ((lower.match(/https?:\/\//g) || []).length > 1) return true;
+      if (lower.includes('usercontent.goog') || lower.includes('localhost') || lower.includes('127.0.0.1')) return true;
+      return false;
+    }
+
+    function generateQrPreview() {
+      const raw = document.getElementById('qrUrlInput').value.trim();
+      if (!raw || isSandboxOrInvalidUrl(raw)) {
+        showToast('정식 배포 인터넷 주소(https://...) 1개만 정확히 입력하세요.', true);
+        return;
+      }
+      const img = document.getElementById('qrImage');
+      const placeholder = document.getElementById('qrPlaceholderText');
+      const caption = document.getElementById('qrCaptionText');
+
+      img.src = `https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=10&data=${encodeURIComponent(raw)}`;
+      img.classList.remove('hidden');
+      caption.classList.remove('hidden');
+      placeholder.classList.add('hidden');
+    }
+
+    async function downloadQrImage() {
+      const img = document.getElementById('qrImage');
+      if (img.classList.contains('hidden') || !img.src) {
+        showToast('먼저 주소를 입력하고 [생성]을 눌러주세요.', true);
+        return;
+      }
+      try {
+        const res = await fetch(img.src);
+        const blob = await res.blob();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = '장수군_버스시간표_QR코드.png';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('QR코드 이미지가 저장되었습니다.');
+      } catch (e) {
+        window.open(img.src, '_blank');
+      }
+    }
+
+    function openFirebaseSetupModal() {
+      const modal = document.getElementById('firebaseSetupModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeFirebaseSetupModal() {
+      const modal = document.getElementById('firebaseSetupModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function exportConfiguredHtml() {
+      const rawText = document.getElementById('firebaseConfigInput').value.trim();
+      const match = rawText.match(/\{[\s\S]*\}/);
+      if (!match) {
+        showToast('firebaseConfig 중괄호({ ... }) 내용을 정확히 붙여넣어 주세요.', true);
+        return;
+      }
+      try {
+        const parsedConfig = (new Function(`return (${match[0]});`))();
+        if (!parsedConfig || !parsedConfig.apiKey || !parsedConfig.projectId) {
+          showToast('apiKey와 projectId가 포함된 설정 코드를 넣어주세요.', true);
+          return;
+        }
+
+        const docClone = document.documentElement.cloneNode(true);
+        const cfgScript = docClone.querySelector('#customFirebaseConfigScript');
+        if (cfgScript) {
+          cfgScript.textContent = `\n    window.__USER_FIREBASE_CONFIG__ = ${JSON.stringify(parsedConfig, null, 2)};\n  `;
+        }
+        // Ensure all admin modals and admin controls are strictly hidden in exported public file
+        ['#firebaseSetupModal', '#adminLoginModal', '#qrModal', '#editorModal', '#adminHeaderControls', '#adminStatusBanner', '#editCurrentRouteBtn', '#emptyStateAddBtn', '#footerAdminLogoutWrap'].forEach(sel => {
+          const el = docClone.querySelector(sel);
+          if (el) {
+            el.classList.add('hidden');
+            el.classList.remove('flex');
+          }
+        });
+        const cfgInputClone = docClone.querySelector('#firebaseConfigInput');
+        if (cfgInputClone) cfgInputClone.textContent = '';
+
+        const fullHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'index.html';
+        a.click();
+        URL.revokeObjectURL(url);
+        closeFirebaseSetupModal();
+        showToast('구글 서버가 연동된 배포용 index.html 파일이 저장되었습니다!');
+      } catch (err) {
+        showToast('설정 코드 형식이 올바르지 않습니다. 다시 확인해 주세요.', true);
+      }
+    }
+
+    function selectCategory(cat, preferredOrigin = null, preferredDest = null) {
+      appState.selectedCategory = cat;
+
+      const btnLocal = document.getElementById('catBtnLocal');
+      const btnExpress = document.getElementById('catBtnExpress');
+
+      if (cat === 'LOCAL') {
+        btnLocal.className = 'py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-emerald-600 text-white border-emerald-600 shadow-sm';
+        btnExpress.className = 'py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-white text-slate-600 border-slate-200 hover:border-blue-300';
+      } else {
+        btnExpress.className = 'py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-blue-600 text-white border-blue-600 shadow-sm';
+        btnLocal.className = 'py-3.5 px-4 rounded-2xl font-black text-base transition flex items-center justify-center gap-2 border-2 bg-white text-slate-600 border-slate-200 hover:border-emerald-300';
+      }
+
+      renderQuickChips();
+      populateOriginDropdown(preferredOrigin, preferredDest);
+    }
+
+    function renderQuickChips() {
+      const container = document.getElementById('quickRouteChips');
+      const routesInCat = appState.routes.filter(r => r.cat === appState.selectedCategory);
+      container.innerHTML = routesInCat.slice(0, 7).map(r => `
+        <button type="button" onclick="jumpToRoute('${escapeHtml(r.origin)}', '${escapeHtml(r.dest)}')"
+          class="text-xs font-bold bg-slate-100 hover:bg-emerald-50 hover:text-emerald-700 text-slate-700 px-2.5 py-1 rounded-lg transition border border-slate-200/80">
+          ${escapeHtml(r.origin)} → ${escapeHtml(r.dest)}
+        </button>
+      `).join('');
+    }
+
+    function jumpToRoute(origin, dest) {
+      const originSelect = document.getElementById('originSelect');
+      originSelect.value = origin;
+      onOriginChange(dest);
+    }
+
+    function populateOriginDropdown(preferredOrigin = null, preferredDest = null) {
+      const routesInCat = appState.routes.filter(r => r.cat === appState.selectedCategory);
+      const origins = [...new Set(routesInCat.map(r => r.origin))];
+
+      const originSelect = document.getElementById('originSelect');
+      if (origins.length === 0) {
+        originSelect.innerHTML = '<option value="">등록된 출발지 없음</option>';
+        document.getElementById('destSelect').innerHTML = '<option value="">등록된 도착지 없음</option>';
+        renderCurrentSchedule();
+        return;
+      }
+
+      originSelect.innerHTML = origins.map(o => `<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join('');
+      if (preferredOrigin && origins.includes(preferredOrigin)) {
+        originSelect.value = preferredOrigin;
+      }
+      onOriginChange(preferredDest);
+    }
+
+    function onOriginChange(preferredDest = null) {
+      const selectedOrigin = document.getElementById('originSelect').value;
+      const matchingRoutes = appState.routes.filter(
+        r => r.cat === appState.selectedCategory && r.origin === selectedOrigin
+      );
+      const dests = [...new Set(matchingRoutes.map(r => r.dest))];
+
+      const destSelect = document.getElementById('destSelect');
+      if (dests.length === 0) {
+        destSelect.innerHTML = '<option value="">도착지 없음</option>';
+      } else {
+        destSelect.innerHTML = dests.map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join('');
+        if (preferredDest && dests.includes(preferredDest)) {
+          destSelect.value = preferredDest;
+        }
+      }
+      renderCurrentSchedule();
+    }
+
+    function renderCurrentSchedule() {
+      const origin = document.getElementById('originSelect').value;
+      const dest = document.getElementById('destSelect').value;
+
+      const route = appState.routes.find(
+        r => r.cat === appState.selectedCategory && r.origin === origin && r.dest === dest
+      );
+
+      const resultContainer = document.getElementById('resultContainer');
+      const emptyState = document.getElementById('emptyResultState');
+
+      if (!route) {
+        resultContainer.classList.add('hidden');
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      resultContainer.classList.remove('hidden');
+      emptyState.classList.add('hidden');
+
+      const badge = document.getElementById('resultCategoryBadge');
+      if (route.cat === 'LOCAL') {
+        badge.textContent = '완행';
+        badge.className = 'bg-emerald-100 text-emerald-800 text-xs font-black px-2.5 py-1 rounded-lg';
+      } else {
+        badge.textContent = '직행';
+        badge.className = 'bg-blue-100 text-blue-800 text-xs font-black px-2.5 py-1 rounded-lg';
+      }
+
+      document.getElementById('resultRouteTitle').innerHTML = `
+        <span>${escapeHtml(route.origin)}</span>
+        <i class="fa-solid fa-arrow-right text-slate-400 text-base"></i>
+        <span>${escapeHtml(route.dest)}</span>
+      `;
+
+      document.getElementById('fareAdult').textContent = `${Number(route.adult || 0).toLocaleString()}원`;
+      document.getElementById('fareYouth').textContent = `${Number(route.youth || 0).toLocaleString()}원`;
+      document.getElementById('fareChild').textContent = `${Number(route.child || 0).toLocaleString()}원`;
+
+      document.getElementById('routeNoteText').textContent =
+        route.note && route.note.trim() ? route.note : '별도 안내사항이 없습니다.';
+
+      const sortedTimes = normalizeTimeEntries(route.times);
+      document.getElementById('timeCountBadge').textContent = `총 ${sortedTimes.length}회`;
+
+      const firstLastEl = document.getElementById('firstLastSummary');
+      const timesGrid = document.getElementById('timesGrid');
+
+      if (sortedTimes.length === 0) {
+        firstLastEl.textContent = '운행 시간 미등록';
+        timesGrid.innerHTML = `<div class="col-span-full text-center py-6 text-xs text-slate-400 font-bold">등록된 출발 시간이 없습니다.</div>`;
+      } else {
+        firstLastEl.textContent = `첫차 ${sortedTimes[0].time} · 막차 ${sortedTimes[sortedTimes.length - 1].time}`;
+        timesGrid.innerHTML = sortedTimes.map((item, idx) => {
+          const isFirst = idx === 0;
+          const isLast = idx === sortedTimes.length - 1 && sortedTimes.length > 1;
+          let badgeHtml = '';
+          let cardStyle = 'bg-slate-50 border-slate-200 text-slate-900';
+
+          if (isFirst) {
+            badgeHtml = '<span class="block text-[10px] font-black text-emerald-600 leading-none mb-0.5">첫차</span>';
+            cardStyle = 'bg-emerald-50/70 border-emerald-300 text-emerald-950';
+          } else if (isLast) {
+            badgeHtml = '<span class="block text-[10px] font-black text-rose-600 leading-none mb-0.5">막차</span>';
+            cardStyle = 'bg-rose-50/70 border-rose-300 text-rose-950';
+          }
+
+          const viaHtml = item.via
+            ? `<span class="mt-1 inline-block text-[11px] font-bold text-slate-600 bg-white/90 border border-slate-200/90 px-1.5 py-0.5 rounded-md leading-tight break-keep">${escapeHtml(item.via)}</span>`
+            : '';
+
+          return `
+            <div class="${cardStyle} border-2 rounded-xl py-2.5 px-2 text-center shadow-2xs flex flex-col items-center justify-center min-h-[64px]">
+              ${badgeHtml}
+              <span class="font-mono text-base sm:text-lg font-black tracking-tight leading-tight">${escapeHtml(item.time)}</span>
+              ${viaHtml}
+            </div>
+          `;
+        }).join('');
+      }
+    }
+
+    function openEditorModal(routeToEdit = null) {
+      if (!appState.isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      const modal = document.getElementById('editorModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      switchModalTab('FORM');
+
+      if (routeToEdit) {
+        loadRouteIntoForm(routeToEdit);
+      } else {
+        resetFormToNew();
+      }
+    }
+
+    function closeEditorModal() {
+      const modal = document.getElementById('editorModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      closeChipViaEdit();
+    }
+
+    function editCurrentRoute() {
+      if (!appState.isAdmin) {
+        openAdminLoginModal();
+        return;
+      }
+      const origin = document.getElementById('originSelect').value;
+      const dest = document.getElementById('destSelect').value;
+      const route = appState.routes.find(
+        r => r.cat === appState.selectedCategory && r.origin === origin && r.dest === dest
+      );
+      openEditorModal(route || null);
+    }
+
+    function switchModalTab(tabName) {
+      const formView = document.getElementById('routeEditorForm');
+      const listView = document.getElementById('modalListView');
+      const backupView = document.getElementById('modalBackupView');
+
+      const tabForm = document.getElementById('modalTabForm');
+      const tabList = document.getElementById('modalTabList');
+      const tabBackup = document.getElementById('modalTabBackup');
+
+      const activeTabClass = 'px-4 py-2.5 text-xs sm:text-sm font-black border-b-2 border-emerald-600 text-emerald-700';
+      const inactiveTabClass = 'px-4 py-2.5 text-xs sm:text-sm font-bold border-b-2 border-transparent text-slate-500 hover:text-slate-800';
+
+      formView.classList.add('hidden');
+      listView.classList.add('hidden');
+      backupView.classList.add('hidden');
+
+      tabForm.className = inactiveTabClass;
+      tabList.className = inactiveTabClass;
+      tabBackup.className = inactiveTabClass;
+
+      document.getElementById('totalRoutesCount').textContent = appState.routes.length;
+
+      if (tabName === 'FORM') {
+        formView.classList.remove('hidden');
+        tabForm.className = activeTabClass;
+      } else if (tabName === 'LIST') {
+        listView.classList.remove('hidden');
+        tabList.className = activeTabClass;
+        renderAllRoutesManageList();
+      } else if (tabName === 'BACKUP') {
+        backupView.classList.remove('hidden');
+        tabBackup.className = activeTabClass;
+      }
+    }
+
+    function resetFormToNew() {
+      switchModalTab('FORM');
+      closeChipViaEdit();
+      document.getElementById('editRouteId').value = '';
+      document.getElementById('formCat').value = appState.selectedCategory;
+      document.getElementById('formOrigin').value = '';
+      document.getElementById('formDest').value = '';
+      document.getElementById('formAdult').value = appState.selectedCategory === 'LOCAL' ? 1000 : 5000;
+      document.getElementById('formYouth').value = appState.selectedCategory === 'LOCAL' ? 500 : 2500;
+      document.getElementById('formChild').value = appState.selectedCategory === 'LOCAL' ? 500 : 2500;
+      document.getElementById('formNote').value = '';
+      document.getElementById('bulkTimesTextarea').value = '';
+      document.getElementById('singleViaInput').value = '';
+
+      appState.formTimes = [];
+      renderFormTimeChips();
+
+      document.getElementById('editingStatusBanner').classList.add('hidden');
+      document.getElementById('deleteEditingRouteBtn').classList.add('hidden');
+    }
+
+    function loadRouteIntoForm(route) {
+      switchModalTab('FORM');
+      closeChipViaEdit();
+      document.getElementById('editRouteId').value = route.id;
+      document.getElementById('formCat').value = route.cat;
+      document.getElementById('formOrigin').value = route.origin;
+      document.getElementById('formDest').value = route.dest;
+      document.getElementById('formAdult').value = route.adult;
+      document.getElementById('formYouth').value = route.youth;
+      document.getElementById('formChild').value = route.child;
+      document.getElementById('formNote').value = route.note || '';
+      document.getElementById('bulkTimesTextarea').value = '';
+      document.getElementById('singleViaInput').value = '';
+
+      appState.formTimes = normalizeTimeEntries(route.times);
+      renderFormTimeChips();
+
+      document.getElementById('editingStatusBanner').classList.remove('hidden');
+      document.getElementById('deleteEditingRouteBtn').classList.remove('hidden');
+    }
+
+    function onAdultFareInput() {
+      const adultVal = Number(document.getElementById('formAdult').value) || 0;
+      const halfVal = Math.round((adultVal * 0.5) / 10) * 10;
+      document.getElementById('formYouth').value = halfVal;
+      document.getElementById('formChild').value = halfVal;
+    }
+
+    function autoFillDiscountFares() {
+      const adultVal = Number(document.getElementById('formAdult').value) || 0;
+      const halfVal = Math.round((adultVal * 0.5) / 10) * 10;
+      document.getElementById('formYouth').value = halfVal;
+      document.getElementById('formChild').value = halfVal;
+      showToast('청소년·어린이 요금이 50% 금액으로 자동 입력되었습니다.');
+    }
+
+    function addSingleTimeChip() {
+      const picker = document.getElementById('singleTimePicker');
+      const viaInput = document.getElementById('singleViaInput');
+      const val = picker.value.trim();
+      const viaVal = viaInput.value.trim();
+
+      if (!val) {
+        showToast('추가할 시간을 먼저 선택하세요.', true);
+        return;
+      }
+      appState.formTimes.push({ time: val, via: viaVal });
+      appState.formTimes.sort((a, b) => a.time.localeCompare(b.time));
+      viaInput.value = '';
+      closeChipViaEdit();
+      renderFormTimeChips();
+    }
+
+    function removeTimeChip(index) {
+      appState.formTimes.splice(index, 1);
+      closeChipViaEdit();
+      renderFormTimeChips();
+    }
+
+    function openChipViaEdit(index) {
+      const item = appState.formTimes[index];
+      if (!item) return;
+      appState.editingChipIndex = index;
+      document.getElementById('editingChipTimeLabel').textContent = item.time;
+      const input = document.getElementById('editingChipViaInput');
+      input.value = item.via || '';
+      document.getElementById('chipViaEditBox').classList.remove('hidden');
+      input.focus();
+    }
+
+    function saveChipViaEdit() {
+      if (appState.editingChipIndex === null) return;
+      const item = appState.formTimes[appState.editingChipIndex];
+      if (item) {
+        item.via = document.getElementById('editingChipViaInput').value.trim();
+      }
+      closeChipViaEdit();
+      renderFormTimeChips();
+      showToast('경유지 정보가 반영되었습니다.');
+    }
+
+    function closeChipViaEdit() {
+      appState.editingChipIndex = null;
+      const box = document.getElementById('chipViaEditBox');
+      if (box) box.classList.add('hidden');
+    }
+
+    function parseTimesFromText(rawText) {
+      if (!rawText || !rawText.trim()) return [];
+      const tokenRegex = /(\d{1,2}:\d{2})(?:\s*\(([^)]*)\))?/g;
+      const results = [];
+      let match;
+      while ((match = tokenRegex.exec(rawText)) !== null) {
+        const [h, m] = match[1].split(':');
+        const hh = Number(h);
+        const mm = Number(m);
+        if (hh >= 0 && hh <= 23 && mm >= 0 && mm <= 59) {
+          results.push({
+            time: `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`,
+            via: match[2] ? match[2].trim() : ''
+          });
+        }
+      }
+      return results;
+    }
+
+    function applyBulkTimes() {
+      const raw = document.getElementById('bulkTimesTextarea').value;
+      const extracted = parseTimesFromText(raw);
+      if (extracted.length === 0) {
+        showToast('유효한 시간 형식(예: 07:30, 09:10(나봄))을 입력해 주세요.', true);
+        return;
+      }
+      extracted.forEach(item => appState.formTimes.push(item));
+      appState.formTimes.sort((a, b) => a.time.localeCompare(b.time));
+      document.getElementById('bulkTimesTextarea').value = '';
+      closeChipViaEdit();
+      renderFormTimeChips();
+      showToast(`${extracted.length}개의 출발 시간이 추가되었습니다.`);
+    }
+
+    function renderFormTimeChips() {
+      const container = document.getElementById('formTimeChipsContainer');
+      document.getElementById('chipCountLabel').textContent = `${appState.formTimes.length}회 등록됨`;
+
+      if (appState.formTimes.length === 0) {
+        container.innerHTML = '<span class="text-xs text-slate-400 py-1">위에서 시간과 경유지를 입력해 추가하세요.</span>';
+        return;
+      }
+
+      container.innerHTML = appState.formTimes.map((item, idx) => `
+        <span class="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-900 font-mono text-xs font-black pl-2.5 pr-1.5 py-1 rounded-lg">
+          <button type="button" onclick="openChipViaEdit(${idx})" class="hover:underline flex items-center gap-1 text-left">
+            <span>${escapeHtml(item.time)}</span>
+            ${item.via ? `<span class="font-sans text-[11px] font-bold text-emerald-700 bg-white px-1.5 py-0.2 rounded border border-emerald-200">${escapeHtml(item.via)}</span>` : ''}
+          </button>
+          <button type="button" onclick="removeTimeChip(${idx})" class="w-4 h-4 rounded-full bg-emerald-200/70 hover:bg-rose-500 hover:text-white flex items-center justify-center text-[10px] transition ml-0.5">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </span>
+      `).join('');
+    }
+
+    async function handleSaveRoute(e) {
+      e.preventDefault();
+
+      const bulkRaw = document.getElementById('bulkTimesTextarea').value;
+      if (bulkRaw.trim()) {
+        const extra = parseTimesFromText(bulkRaw);
+        extra.forEach(item => appState.formTimes.push(item));
+        appState.formTimes.sort((a, b) => a.time.localeCompare(b.time));
+        document.getElementById('bulkTimesTextarea').value = '';
+      }
+
+      const idInput = document.getElementById('editRouteId').value.trim();
+      const cat = document.getElementById('formCat').value;
+      const origin = document.getElementById('formOrigin').value.trim();
+      const dest = document.getElementById('formDest').value.trim();
+      const adult = Math.max(0, Number(document.getElementById('formAdult').value) || 0);
+      const youth = Math.max(0, Number(document.getElementById('formYouth').value) || 0);
+      const child = Math.max(0, Number(document.getElementById('formChild').value) || 0);
+      const note = document.getElementById('formNote').value.trim();
+
+      if (!origin || !dest) {
+        showToast('출발 터미널과 도착 터미널을 모두 입력해 주세요.', true);
+        return;
+      }
+
+      if (appState.formTimes.length === 0) {
+        showToast('출발 시간을 최소 1개 이상 추가해 주세요.', true);
+        return;
+      }
+
+      const sortedTimes = normalizeTimeEntries(appState.formTimes);
+
+      if (idInput) {
+        const idx = appState.routes.findIndex(r => r.id === idInput);
+        if (idx !== -1) {
+          appState.routes[idx] = { ...appState.routes[idx], cat, origin, dest, adult, youth, child, times: sortedTimes, note };
+        }
+      } else {
+        const dupIdx = appState.routes.findIndex(
+          r => r.cat === cat && r.origin === origin && r.dest === dest
+        );
+        if (dupIdx !== -1) {
+          appState.routes[dupIdx] = { ...appState.routes[dupIdx], adult, youth, child, times: sortedTimes, note };
+        } else {
+          appState.routes.unshift({
+            id: 'route_' + Date.now(),
+            cat, origin, dest, adult, youth, child, times: sortedTimes, note
+          });
+        }
+      }
+
+      await persistAllDataToStorage();
+      closeEditorModal();
+      selectCategory(cat, origin, dest);
+      showToast(`${origin} → ${dest} 시간표가 저장되었습니다.`);
+    }
+
+    async function deleteCurrentEditingRoute() {
+      const idInput = document.getElementById('editRouteId').value.trim();
+      if (!idInput) return;
+      appState.routes = appState.routes.filter(r => r.id !== idInput);
+      await persistAllDataToStorage();
+      closeEditorModal();
+      selectCategory(appState.selectedCategory);
+      showToast('노선이 삭제되었습니다.');
+    }
+
+    function renderAllRoutesManageList() {
+      const listEl = document.getElementById('allRoutesManageList');
+      document.getElementById('totalRoutesCount').textContent = appState.routes.length;
+
+      if (appState.routes.length === 0) {
+        listEl.innerHTML = '<p class="text-center text-xs text-slate-400 py-8">등록된 노선이 없습니다.</p>';
+        return;
+      }
+
+      listEl.innerHTML = appState.routes.map(r => {
+        const badge = r.cat === 'LOCAL'
+          ? '<span class="bg-emerald-100 text-emerald-800 text-[11px] font-black px-2 py-0.5 rounded">완행</span>'
+          : '<span class="bg-blue-100 text-blue-800 text-[11px] font-black px-2 py-0.5 rounded">직행</span>';
+        return `
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3 flex items-center justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2">
+                ${badge}
+                <strong class="text-sm font-black text-slate-900">${escapeHtml(r.origin)} → ${escapeHtml(r.dest)}</strong>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1 font-semibold">
+                일반 ${Number(r.adult).toLocaleString()}원 · 청소년 ${Number(r.youth).toLocaleString()}원 · 총 ${r.times.length}회 운행
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="editRouteById('${escapeHtml(r.id)}')" class="bg-white hover:bg-emerald-50 text-emerald-700 border border-slate-200 text-xs font-bold px-3 py-1.5 rounded-lg transition">
+                수정
+              </button>
+              <button type="button" onclick="deleteRouteById('${escapeHtml(r.id)}')" class="bg-white hover:bg-rose-50 text-rose-600 border border-slate-200 text-xs font-bold px-2.5 py-1.5 rounded-lg transition">
+                삭제
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function editRouteById(id) {
+      const found = appState.routes.find(r => r.id === id);
+      if (found) loadRouteIntoForm(found);
+    }
+
+    async function deleteRouteById(id) {
+      appState.routes = appState.routes.filter(r => r.id !== id);
+      await persistAllDataToStorage();
+      renderAllRoutesManageList();
+      selectCategory(appState.selectedCategory);
+      showToast('노선이 삭제되었습니다.');
+    }
+
+    function exportRoutesJson() {
+      const dataStr = JSON.stringify(appState.routes, null, 2);
+      const blob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `장수군_버스시간표_백업_${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('백업 파일(.json)을 다운로드했습니다.');
+    }
+
+    function importRoutesJson(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async function(e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (!Array.isArray(parsed) || parsed.length === 0) {
+            showToast('올바른 시간표 백업 파일이 아닙니다.', true);
+            return;
+          }
+          appState.routes = normalizeRoutesList(parsed);
+          await persistAllDataToStorage();
+          selectCategory(appState.selectedCategory);
+          renderAllRoutesManageList();
+          showToast(`${appState.routes.length}개 노선 데이터를 불러왔습니다.`);
+        } catch (err) {
+          showToast('JSON 파일을 읽는 중 오류가 발생했습니다.', true);
+        }
+        event.target.value = '';
+      };
+      reader.readAsText(file);
+    }
+
+    async function confirmResetToDefault() {
+      const btn = document.getElementById('resetDefaultBtn');
+      if (!appState.resetConfirmPending) {
+        appState.resetConfirmPending = true;
+        btn.textContent = '정말 초기화하려면 한 번 더 클릭하세요';
+        setTimeout(() => {
+          appState.resetConfirmPending = false;
+          if (btn) btn.textContent = '초기 데이터로 복원';
+        }, 4000);
+        return;
+      }
+
+      appState.resetConfirmPending = false;
+      btn.textContent = '초기 데이터로 복원';
+      appState.routes = normalizeRoutesList(DEFAULT_ROUTES);
+      await persistAllDataToStorage();
+      selectCategory('LOCAL');
+      renderAllRoutesManageList();
+      showToast('초기 기본 시간표로 복원되었습니다.');
+    }
+
+    let toastTimer = null;
+    function showToast(msg, isError = false) {
+      const banner = document.getElementById('toastBanner');
+      const icon = document.getElementById('toastIcon');
+      const text = document.getElementById('toastMessage');
+
+      text.textContent = msg;
+      icon.className = isError
+        ? 'fa-solid fa-circle-exclamation text-rose-400'
+        : 'fa-solid fa-circle-check text-emerald-400';
+
+      banner.classList.remove('opacity-0', 'translate-y-4');
+      banner.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        banner.classList.add('opacity-0', 'translate-y-4');
+      }, 2800);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    let brandTapCount = 0;
+    let brandTapTimer = null;
+    function handleBrandIconTap() {
+      if (appState.isAdmin) {
+        openEditorModal(null);
+        return;
+      }
+      brandTapCount++;
+      clearTimeout(brandTapTimer);
+      if (brandTapCount >= 5) {
+        brandTapCount = 0;
+        openAdminLoginModal();
+      } else {
+        brandTapTimer = setTimeout(() => {
+          brandTapCount = 0;
+        }, 1800);
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey && e.shiftKey && (e.key === 'E' || e.key === 'e')) {
+        e.preventDefault();
+        if (appState.isAdmin) {
+          openEditorModal(null);
+        } else {
+          openAdminLoginModal();
+        }
+      }
+    });
+
+    window.handleBrandIconTap = handleBrandIconTap;
+    window.selectCategory = selectCategory;
+    window.onOriginChange = onOriginChange;
+    window.renderCurrentSchedule = renderCurrentSchedule;
+    window.jumpToRoute = jumpToRoute;
+    window.openEditorModal = openEditorModal;
+    window.closeEditorModal = closeEditorModal;
+    window.editCurrentRoute = editCurrentRoute;
+    window.switchModalTab = switchModalTab;
+    window.resetFormToNew = resetFormToNew;
+    window.onAdultFareInput = onAdultFareInput;
+    window.autoFillDiscountFares = autoFillDiscountFares;
+    window.addSingleTimeChip = addSingleTimeChip;
+    window.removeTimeChip = removeTimeChip;
+    window.openChipViaEdit = openChipViaEdit;
+    window.saveChipViaEdit = saveChipViaEdit;
+    window.closeChipViaEdit = closeChipViaEdit;
+    window.applyBulkTimes = applyBulkTimes;
+    window.handleSaveRoute = handleSaveRoute;
+    window.deleteCurrentEditingRoute = deleteCurrentEditingRoute;
+    window.editRouteById = editRouteById;
+    window.deleteRouteById = deleteRouteById;
+    window.exportRoutesJson = exportRoutesJson;
+    window.importRoutesJson = importRoutesJson;
+    window.confirmResetToDefault = confirmResetToDefault;
+    window.openAdminLoginModal = openAdminLoginModal;
+    window.closeAdminLoginModal = closeAdminLoginModal;
+    window.submitAdminLogin = submitAdminLogin;
+    window.logoutAdminMode = logoutAdminMode;
+    window.changeAdminPassword = changeAdminPassword;
+    window.openQrModal = openQrModal;
+    window.closeQrModal = closeQrModal;
+    window.clearQrUrlInput = clearQrUrlInput;
+    window.generateQrPreview = generateQrPreview;
+    window.downloadQrImage = downloadQrImage;
+    window.openFirebaseSetupModal = openFirebaseSetupModal;
+    window.closeFirebaseSetupModal = closeFirebaseSetupModal;
+    window.exportConfiguredHtml = exportConfiguredHtml;
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      loadInitialLocalCache();
+      selectCategory('LOCAL');
+
+      const params = new URLSearchParams(window.location.search);
+      const isSessionAuth = sessionStorage.getItem('jangsu_bus_admin_auth_v1') === 'true';
+
+      if (isSessionAuth) {
+        setAdminMode(true);
+      } else {
+        setAdminMode(false);
+        if (params.get('admin') === '1') {
+          openAdminLoginModal();
+        }
+      }
+
+      await initCloudSync();
+    });
+  </script>
+
+</body></html>
